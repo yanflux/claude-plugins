@@ -7,8 +7,9 @@
     "base_url": {
       "type": "string",
       "title": "YanFlux API URL",
-      "description": "Your YanFlux deployment's API base URL, without a trailing slash (the MCP server is at <base_url>/mcp)",
-      "required": true
+      "description": "Leave blank for https://api.yanflux.com. Set it only to reach another YanFlux deployment: its API base URL, without a trailing slash (the MCP server is at <base_url>/mcp)",
+      "required": false,
+      "default": "https://api.yanflux.com"
     },
     "api_token": {
       "type": "string",

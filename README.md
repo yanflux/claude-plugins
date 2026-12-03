@@ -15,11 +15,9 @@ claude plugin marketplace add yanflux/claude-plugins
 claude plugin install yanflux@yanflux
 ```
 
-When the plugin is enabled, Claude Code asks for:
-
-- **YanFlux API URL**: `https://api.yanflux.com`
-- **Personal access token**: your `yfx_` token. It is kept in your operating
-  system's credential store.
+When the plugin is enabled, Claude Code asks for your **personal access
+token** (`yfx_…`), which it keeps in your operating system's credential store.
+Leave **YanFlux API URL** blank; it defaults to `https://api.yanflux.com`.
 
 Run `/mcp` to check that the `yanflux` server is connected, then ask for a
 simulation.
@@ -33,7 +31,7 @@ https://www.yanflux.com/docs/external-access.
   `fire-simulation` skill. See its [README](plugins/yanflux/README.md).
 - `.claude-plugin/marketplace.json`: the marketplace listing.
 
-Every run an agent starts spends credits from your YanFlux account. The agent
+The plugin is MIT licensed (see [LICENSE](LICENSE)). Every run an agent starts spends credits from your YanFlux account. The agent
 asks before its first run and sets a credit limit on each one, and your token's
 credit cap limits the total.
 

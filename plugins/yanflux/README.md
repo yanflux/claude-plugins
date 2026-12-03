@@ -17,8 +17,9 @@ notes.
    claude plugin install yanflux@yanflux
    ```
 
-3. Claude Code asks for the API URL (`https://api.yanflux.com`) and the token
-   when the plugin is enabled. The token is kept in your OS credential store.
+3. Claude Code asks for the token when the plugin is enabled and keeps it in
+   your OS credential store. Leave the API URL blank; it defaults to
+   `https://api.yanflux.com`.
 4. Check the connection with `/mcp`, then ask for a simulation, or run
    `/yanflux:fire-simulation`.
 
