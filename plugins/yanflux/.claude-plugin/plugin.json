@@ -1,0 +1,21 @@
+{
+  "name": "yanflux",
+  "version": "0.1.0",
+  "description": "Author, validate, run and read YanFlux fire simulations (FDS physics on cloud GPUs) through the YanFlux MCP server",
+  "author": { "name": "YanFlux" },
+  "userConfig": {
+    "base_url": {
+      "type": "string",
+      "title": "YanFlux API URL",
+      "description": "Your YanFlux deployment's API base URL, without a trailing slash (the MCP server is at <base_url>/mcp)",
+      "required": true
+    },
+    "api_token": {
+      "type": "string",
+      "title": "Personal access token",
+      "description": "A yfx_ token from your YanFlux account page; give it read, author and run, and a credit cap you are comfortable with",
+      "required": true,
+      "sensitive": true
+    }
+  }
+}

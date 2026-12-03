@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "yanflux": {
+      "type": "http",
+      "url": "${user_config.base_url}/mcp",
+      "headers": { "Authorization": "Bearer ${user_config.api_token}" }
+    }
+  }
+}

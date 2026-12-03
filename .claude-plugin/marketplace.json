@@ -1,0 +1,14 @@
+{
+  "name": "yanflux",
+  "owner": {
+    "name": "YanFlux"
+  },
+  "description": "YanFlux plugins for Claude Code",
+  "plugins": [
+    {
+      "name": "yanflux",
+      "source": "./plugins/yanflux",
+      "description": "Author, validate, run and read YanFlux fire simulations from Claude Code"
+    }
+  ]
+}
