@@ -18,9 +18,11 @@ rejects.
 2. **Design the deck.** Work through the checklist below. When you are unsure
    of a number, call `design_guidance` with a topic, or read the matching note in
    [references](references/): do not guess.
-3. **Validate.** `validate` is free. Fix every error and every warning that
-   matters (an under-resolved fire, missing outputs), then validate again. Its
-   `estimate` gives the expected credits and wall time.
+3. **Validate.** `validate` is free and takes the deck in either form
+   (`scenario` or `fds`); an FDS deck is imported first and its
+   `import_warnings` list what did not carry over. Fix every error and every
+   warning that matters (an under-resolved fire, missing outputs), then validate
+   again. Its `estimate` gives the expected credits and wall time.
 4. **Agree the spend.** Tell the user the estimate and get a yes before the
    first run. Pass `max_credits`, the most this run may reserve: a little above
    the estimate's `reserve_credits`, never more than the user agreed to.

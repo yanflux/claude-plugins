@@ -1,6 +1,6 @@
 {
   "name": "yanflux",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Author, validate, run and read YanFlux fire simulations (FDS physics on cloud GPUs) through the YanFlux MCP server",
   "author": { "name": "YanFlux" },
   "userConfig": {
